@@ -2,7 +2,8 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Forge W&F 3D - Cecil Weiss</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forge W&amp;F 3D - Cecil Weiss</title>
     <style>
         /* Reset básico */
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -75,12 +76,25 @@
             background-color: #ff6600; /* Fica laranja ao tocar */
             border-color: #ff6600;
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Destaque do primeiro botão (Gestão Condominial) */
+        /* Se preferir igual aos outros, basta remover esta classe do link */
+        .btn-condominio {
+            background-color: #142640; /* Azul-marinho institucional */
+            border-color: #b8934a; /* Borda dourada */
+        }
+
+        .btn-condominio:hover, .btn-condominio:active {
+            background-color: #1d3557;
+            border-color: #d4af37;
+            box-shadow: 0 4px 14px rgba(184, 147, 74, 0.3);
         }
 
         /* Botão específico do WhatsApp (Opcional: se quiser verde, mude aqui) */
         .btn-whatsapp {
-             /* Se quiser verde: background-color: #25D366; */
+            /* Se quiser verde: background-color: #25D366; */
         }
 
         /* Rodapé */
@@ -92,41 +106,44 @@
             width: 100%;
             padding-top: 20px;
         }
-        
+
         .footer p { margin: 5px 0; }
     </style>
 </head>
 <body>
 
     <div class="card-container">
-        
-        <img src="logo.jpg" alt="Logo Forge W&F 3D" class="logo-img">
+
+        <img src="logo.jpg" alt="Logo Forge W&amp;F 3D" class="logo-img">
 
         <h1>Cecil Weiss</h1>
-        <h2>Forge W&F 3D</h2>
+        <h2>Forge W&amp;F 3D</h2>
 
-        <a href="https://wa.me/5512991095801" class="btn btn-whatsapp" target="_blank">
+        <a href="https://cecilweiss.github.io/cecilgestaocondominial/" class="btn btn-condominio" target="_blank" rel="noopener noreferrer">
+            Cecil — Gestão Condominial
+        </a>
+
+        <a href="https://wa.me/5512991095801" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
             Chamar no WhatsApp
         </a>
 
-        <a href="https://forgewf3d.com" class="btn" target="_blank">
+        <a href="https://forgewf3d.com" class="btn" target="_blank" rel="noopener noreferrer">
             Visitar nosso Site
         </a>
 
-        <!-- Novos links adicionados -->
-        <a href="https://www.youtube.com/c/CecilWeiss" class="btn" target="_blank">
+        <a href="https://www.youtube.com/c/CecilWeiss" class="btn" target="_blank" rel="noopener noreferrer">
             YouTube
         </a>
 
-        <a href="https://www.instagram.com/cecilweiss/" class="btn" target="_blank">
+        <a href="https://www.instagram.com/cecilweiss/" class="btn" target="_blank" rel="noopener noreferrer">
             Instagram
         </a>
 
-        <a href="https://x.com/cecilweiss" class="btn" target="_blank">
+        <a href="https://x.com/cecilweiss" class="btn" target="_blank" rel="noopener noreferrer">
             X (Twitter)
         </a>
 
-        <a href="https://www.facebook.com/cecil.weiss" class="btn" target="_blank">
+        <a href="https://www.facebook.com/cecil.weiss" class="btn" target="_blank" rel="noopener noreferrer">
             Facebook
         </a>
 
@@ -134,13 +151,13 @@
             Enviar E-mail
         </a>
 
-        <a href="https://www.almeidaprado.net/" class="btn" target="_blank">
+        <a href="https://www.almeidaprado.net/" class="btn" target="_blank" rel="noopener noreferrer">
             Almeida Prado
         </a>
 
         <div class="footer">
             <p>Jacareí - São Paulo - Brasil</p>
-            <p>&copy; 2026 Forge W&F 3D</p>
+            <p>&copy; 2026 Forge W&amp;F 3D</p>
         </div>
 
     </div>
